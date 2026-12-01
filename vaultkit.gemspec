@@ -11,7 +11,7 @@ Gem::Specification.new do |spec|
   spec.summary       = "VaultKit CLI"
   spec.description   = "Command-line interface for interacting with the VaultKit control plane"
   spec.homepage      = "https://vaultkit.io"
-  spec.license       = "Nonstandard"
+  spec.license       = "MIT"
 
   spec.required_ruby_version = ">= 3.0"
   spec.require_paths = ["lib"]
@@ -19,7 +19,8 @@ Gem::Specification.new do |spec|
   spec.files = Dir[
     "lib/**/*",
     "bin/*",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ]
 
   spec.executables = ["vkit"]
